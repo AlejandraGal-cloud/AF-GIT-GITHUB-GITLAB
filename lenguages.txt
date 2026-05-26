@@ -1,0 +1,3 @@
+python - strong
+JavaScript - strong
+c++ - weak
